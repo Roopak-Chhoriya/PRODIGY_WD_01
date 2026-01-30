@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prodigy WD_01 | Cinematic Navigation</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Floating orbs background -->
+  <div class="floating-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Scroll sentinel (for navbar state) -->
+  <div class="scroll-sentinel"></div>
+
+  <!-- Asymmetrical Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-content">
+      <div class="nav-left">
+        <a href="#home" class="nav-logo">
+          <div class="logo-ring"></div>
+          PRODIGY
+        </a>
+      </div>
+
+      <div class="nav-center">
+        <a href="#home" class="nav-item active" data-scroll="home">Home</a>
+        <a href="#services" class="nav-item" data-scroll="services">Services</a>
+        <a href="#works" class="nav-item" data-scroll="works">Works</a>
+        <a href="#about" class="nav-item" data-scroll="about">About</a>
+        <a href="#contact" class="nav-item cta" data-scroll="contact">
+          Contact
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <div class="nav-progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HERO -->
+    <section
+      id="home"
+      class="section hero-section"
+      data-scroll-section="home"
+    >
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-tagline">WEB DEVELOPMENT INTERNSHIP</div>
+          <h1 class="hero-title">
+            <span class="title-line">Cinematic</span>
+            <span class="title-line">Interactive</span>
+            <span class="title-line gradient-text">Navigation</span>
+          </h1>
+          <p class="hero-description">
+            Task 01: Advanced responsive landing page with smooth scroll,
+            scroll-aware navigation, and micro‑interactions.
+          </p>
+          <div class="hero-cta">
+            <a href="#services" class="btn btn-primary magnetic-element">
+              <span>Discover Features</span>
+              <svg class="btn-icon" viewBox="0 0 24 24">
+                <path
+                  d="M9 18l6-6-6-6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  fill="none"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="demo-mockup magnetic-element">
+            <div class="mockup-screen">
+              <div class="mockup-nav"></div>
+              <div class="mockup-line"></div>
+              <div class="mockup-line wide"></div>
+              <div class="mockup-cards">
+                <div class="mockup-card"></div>
+                <div class="mockup-card"></div>
+                <div class="mockup-card"></div>
+              </div>
+            </div>
+            <div class="mockup-glow"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section
+      id="services"
+      class="section"
+      data-scroll-section="services"
+    >
+      <div class="container">
+        <div class="section-header magnetic-element">
+          <h2>Advanced Features</h2>
+          <p>Every detail crafted for a polished internship project.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item magnetic-element">
+            <div class="feature-number">01</div>
+            <h3>Sticky Navbar</h3>
+            <p>
+              Fixed navigation that changes style on scroll and highlights the
+              section currently in view.
+            </p>
+          </div>
+
+          <div class="feature-item magnetic-element">
+            <div class="feature-number">02</div>
+            <h3>Smooth Scrolling</h3>
+            <p>
+              Clicking a nav item smoothly scrolls to each section for a clean
+              one‑page experience.
+            </p>
+          </div>
+
+          <div class="feature-item magnetic-element">
+            <div class="feature-number">03</div>
+            <h3>Micro‑interactions</h3>
+            <p>
+              Hover states and depth effects create a modern, interactive feel
+              without heavy libraries.
+            </p>
+          </div>
+
+          <div class="feature-item magnetic-element">
+            <div class="feature-number">04</div>
+            <h3>Responsive Layout</h3>
+            <p>
+              Layout adapts to desktop and mobile with consistent spacing,
+              typography and rhythm.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works" class="section alternate" data-scroll-section="works">
+      <div class="container">
+        <div class="section-header magnetic-element">
+          <h2>Live Preview</h2>
+          <p>Real‑time interaction statistics.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card magnetic-element">
+            <div class="stat-value">142ms</div>
+            <div class="stat-label">Motion Duration</div>
+          </div>
+          <div class="stat-card magnetic-element">
+            <div class="stat-value">60</div>
+            <div class="stat-label">FPS</div>
+          </div>
+          <div class="stat-card magnetic-element">
+            <div class="stat-value">✨</div>
+            <div class="stat-label">Custom Feel</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section
+      id="about"
+      class="section"
+      data-scroll-section="about"
+    >
+      <div class="container">
+        <div class="section-header magnetic-element">
+          <h2>About This Task</h2>
+          <p>
+            Built for Prodigy InfoTech Web Development Internship – Task 01:
+            Responsive landing page with interactive navigation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / REPO -->
+    <section
+      id="contact"
+      class="section contact-section"
+      data-scroll-section="contact"
+    >
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-content magnetic-element">
+            <h2>PRODIGY_WD_01</h2>
+            <p>Ready for GitHub submission and LinkedIn showcase.</p>
+            <a href="#" class="btn btn-outline">View Repository</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Cursor (must be last in body) -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
